@@ -439,4 +439,30 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **Si la GreenPoint incluye IVA** (diferencia ~$1 M): **recomendación, Felicity** por precio y garantía de 10 años. Los años 6–10 de garantía valen más o menos lo mismo que la diferencia. La GreenPoint, solo si se prioriza la certificación de seguridad independiente.
 - **Si la GreenPoint es más IVA** (~$11,25 M): Felicity, sin duda.
 - **Pendiente:** confirmar el IVA de la GreenPoint; pedir a Powertek el precio del Black Week; compatibilidad escrita con el SRNE, garantía en Colombia y flete.
-- **Envío (2026-12-01):** ~$300 000 para "la otra", que se asume es la Felicity, despachada desde Yumbo ⚠️. Totales: Felicity ≈ $8,75 M frente a GreenPoint ≈ $9,45 M (si incluye IVA y el envío). La diferencia es de ~$0,7 M y **se mantiene la recomendación de la Felicity** por la garantía de 10 años.
+- **Envío (2026-12-01):** ~$300 000 para la Felicity (**confirmado por el propietario**), despachada desde Yumbo. Totales: Felicity ≈ $8,75 M frente a GreenPoint ≈ $9,45 M (si incluye IVA y el envío). La diferencia es de ~$0,7 M y **se mantiene la recomendación de la Felicity** por la garantía de 10 años.
+
+## 13. GoodWe GW16.1-BAT-LV-G10 y clasificación de marcas (2026-12-01)
+**GoodWe GW16.1-BAT-LV-G10** (serie Lynx A G4):
+- 16,1 kWh (314 Ah), ≥ 14,9 kWh útiles, 51,2 V.
+- Carga/descarga máxima 157/200 A.
+- **IP65** (exterior), ≤ 122 kg, comunicación CAN, carga 0–55 °C.
+- **Ampliación:** debe hacerse dentro del año siguiente a la fabricación; después requiere la unidad de paralelo GW12/2-MPU-LV-G10.
+- ⚠️ **Compatibilidad con el SRNE ASP no encontrada.** La tabla de GoodWe lista inversores GoodWe; probablemente habría que usarla sin comunicación.
+- Precio: ⏳.
+- **Fuentes:**
+  - [GoodWe Lynx A G4 16 kWh](https://en.goodwe.com/lynx-a-g4-series-16kwh)
+  - [Ficha Lynx A G4 (ENF)](https://www.enfsolar.com/pv/storage-system-datasheet/18208)
+
+**Clasificación por gamas** (criterio propio; no hay lista oficial para baterías):
+- **Alta:** BYD, Huawei, LG, Pylontech, GoodWe, Victron, Sungrow.
+- **Media-alta:** Deye, Dyness, Pytes, Growatt.
+- **Media:** Felicity, Must, SRNE.
+- **Entrada / marca de distribuidor:** GreenPoint ⚠️ (fabricante no identificado; su ficha de rack menciona *"OEM & ODM support"* y un BMS *"GenixGreen"*), Tensite.
+
+**Felicity frente a GreenPoint:**
+- **Felicity es mejor como marca:** fabricante desde 2007 en Guangzhou, ~1 800–2 000 empleados y presencia en 150+ países (datos de la empresa); filial en Miami.
+  - [Perfil ENF](https://www.enfsolar.com/felicitysolar)
+  - [Felicity en Energy Storage News](https://www.energy-storage.news/industry-updates/felicitysolar-showcases-solar-and-energy-storage-solutions-at-140th-canton-fair/)
+- **La GreenPoint ES-BOX12 es mejor en certificación** del producto (IEC 62619 + UL1973 de Intertek, frente a UN38.3).
+- **Conclusión:** la Felicity sigue siendo la recomendada por marca, garantía de 10 años y precio (~$8,75 M con envío, frente a ~$9,45 M).
+
