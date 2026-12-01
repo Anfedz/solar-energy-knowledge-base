@@ -426,3 +426,17 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   - **Criterio:** la ES-BOX12 de 16 kWh vale la pena si cuesta **≤ ~$7,5–8 M**. Si no, la Felicity a $6,6–7,1 M sigue siendo la mejor relación precio/beneficio.
 - **Compatibilidad con el SRNE:** la ficha dice "compatible con múltiples marcas de inversores", sin lista ⚠️. Pedir confirmación escrita, protocolo y cable.
 
+### 12.1 Precios recibidos y decisión (2026-12-01)
+| | Felicity FLA48314-EU (Powertek) | GreenPoint ES-BOX12 MAX+(G)-B04 |
+|---|---|---|
+| Precio | **$7,1 M + IVA ≈ $8,45 M** (el Black Week fue de $6,6 M + IVA ≈ $7,85 M) | **$9 450 000** (⚠️ confirmar si incluye IVA; si no, ≈ $11,25 M) |
+| COP/kWh | ~0,53 M | ~0,59 M (con IVA incluido) |
+| Garantía | **10 años** | 5 años |
+| Certificaciones | UN38.3 | **IEC 62619, UL1973 (Intertek)**, CE, CEI 0-21, UN38.3 |
+| Corriente | 160 A | 200 A |
+| Seguridad incorporada | Extinción por aerosol, breaker, fusible | Breaker opcional |
+
+- **Si la GreenPoint incluye IVA** (diferencia ~$1 M): **recomendación, Felicity** por precio y garantía de 10 años. Los años 6–10 de garantía valen más o menos lo mismo que la diferencia. La GreenPoint, solo si se prioriza la certificación de seguridad independiente.
+- **Si la GreenPoint es más IVA** (~$11,25 M): Felicity, sin duda.
+- **Pendiente:** confirmar el IVA de la GreenPoint; pedir a Powertek el precio del Black Week; compatibilidad escrita con el SRNE, garantía en Colombia y flete.
+
