@@ -401,3 +401,28 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   - Detalle técnico en `04-tecnico-cientifico/baterias-tecnologia-y-vida-util.md`.
 - **Vida útil estimada:** con ~0,45–0,6 ciclos por día, los 8 000 ciclos equivalen a 36–48 años. En la práctica la limita el **envejecimiento por tiempo y calor**: **12–15 años o más** si se ubica en un lugar fresco (20–30 °C). Fin de vida = 70 % de capacidad (~11 kWh).
 
+## 12. GreenPoint serie ES-BOX12: ficha compartida por el propietario (2026-12-01)
+| Modelo | Energía | Capacidad | Corriente máx. carga/descarga | Peso | Energía procesada (límite) |
+|---|---|---|---|---|---|
+| ES-BOX12 | 5,12 kWh | 100 Ah | 100 A | 51 kg | 11 MWh |
+| ES-BOX12 PLUS | 10,24 kWh | 200 Ah | 150 A | 90 kg | 22 MWh |
+| ES-BOX12 MAX | 14,34 kWh | 280 Ah | 200 A | 122 kg | 31 MWh |
+| **ES-BOX12 MAX+(G)-B04** | **16,08 kWh** | **314 Ah** | **200 A** | 122 kg | 35 MWh |
+
+- **Comunes a todos:**
+  - LFP de 51,2 V; carga a 56,8 V; corte a 44,8 V.
+  - **> 8 000 ciclos** (25 °C, 0,5C, 90 % de descarga, 65 % de capacidad al final).
+  - Carga de 0–55 °C; RS485/CAN; hasta 16 en paralelo; pantalla táctil; Wi-Fi y breaker opcionales.
+  - **Garantía de 5 años.**
+- **Certificaciones:**
+  - Batería completa: **CEI 0-21, CE, IEC 62619, UL1973 (Intertek)**, MSDS, UN38.3.
+  - Celdas: UL1642, IEC 62619.
+  - Es **mejor que la Felicity** (solo UN38.3) y que la GreenPoint de rack ESS-KS (IEC 62619).
+- **Frente a la Felicity FLA48314-EU (16 kWh):**
+  - **La ES-BOX12 gana en** certificaciones de seguridad y en corriente (200 A frente a 160).
+  - **La Felicity gana en** garantía (10 años frente a 5) y en el fin de vida de los ciclos (70 % frente a 65 %).
+  - **El límite de 35 MWh no restringe:** el uso estimado es de ~2,4–3,3 MWh/año.
+- **Precio:** ⏳ no informado. Referencia: Emergente publicaba la ES-BOX12 de 5,12 kWh a ~$9,6 M (muy cara).
+  - **Criterio:** la ES-BOX12 de 16 kWh vale la pena si cuesta **≤ ~$7,5–8 M**. Si no, la Felicity a $6,6–7,1 M sigue siendo la mejor relación precio/beneficio.
+- **Compatibilidad con el SRNE:** la ficha dice "compatible con múltiples marcas de inversores", sin lista ⚠️. Pedir confirmación escrita, protocolo y cable.
+
