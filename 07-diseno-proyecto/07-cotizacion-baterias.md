@@ -487,3 +487,10 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **Lectura:** es la mejor batería del análisis en ciclos, certificaciones y protección. **Con el SRNE solo se justifica** si GoodWe o el vendedor confirman por escrito la compatibilidad y la garantía, y si el precio es ≤ ~Felicity + 1,5 M. Si no, se mantiene la **Felicity**.
 - ⏳ **Pendiente:** precio con IVA y envío; garantía; compatibilidad con el SRNE ASP4865U140-H.
 - **Garantía (2026-12-01):** el propietario informa que la GoodWe Lynx A G4 tiene **10 años de garantía**, igual que la Felicity. Con eso la GoodWe supera técnicamente a la Felicity. La decisión depende de (1) que la garantía aplique con un inversor SRNE, (2) la comunicación con el ASP4865U140-H y (3) el precio. Criterio: vale la pena si (1) se confirma por escrito y cuesta ≤ ~Felicity + 1,5–2 M.
+- **Integración GoodWe ↔ SRNE (2026-12-01):** no hay protocolo declarado. Opciones:
+  1. **Modo voltaje** (08 = USER, 01 = SBU). Voltajes y corriente según el manual de GoodWe (la ficha solo da 45,92–57,76 V; carga ≤ 157 A y el SRNE da máximo 140 A).
+  2. **Probar CAN con protocolo Pylontech** (32 = CAN, 33 = PYL). Los pines 4 (CAN-H) y 5 (CAN-L) son los del **SRNE**; los de la GoodWe salen de su manual ⚠️. Si falla, el SRNE marca error 03 y se vuelve al modo voltaje.
+  3. **Intermediario tipo Solar Assistant:** puede cambiar la prioridad del SRNE según el % de carga y la hora, si soporta la batería ⚠️.
+  4. **Confirmar con GoodWe:** garantía con inversor SRNE, manual (pines y voltajes) y monitoreo propio (app SEMS).
+  - **Criterio:** sin garantía confirmada con el SRNE, no comprar. Con garantía y precio cercano al de la Felicity, es una opción válida en modo voltaje. Si se prefiere lo simple, la Felicity (protocolo Pylontech ya soportado por el SRNE).
+
