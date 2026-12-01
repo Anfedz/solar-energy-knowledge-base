@@ -466,3 +466,24 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **La GreenPoint ES-BOX12 es mejor en certificación** del producto (IEC 62619 + UL1973 de Intertek, frente a UN38.3).
 - **Conclusión:** la Felicity sigue siendo la recomendada por marca, garantía de 10 años y precio (~$8,75 M con envío, frente a ~$9,45 M).
 
+### 13.1 Ficha oficial GoodWe Lynx A G4 16 kWh (LATAM-ES V2.1, junio de 2026), compartida por el propietario
+| Dato | Valor |
+|---|---|
+| Modelo | GW16.1-BAT-LV-G10 |
+| Energía / útil | 16,1 kWh (314 Ah) / ≥ 14,9 kWh |
+| Voltaje | 51,2 V (45,92–57,76 V) |
+| Corriente continua | carga 157 A / descarga 200 A; potencia 8 kW de entrada / 10 kW de salida / 16 kW pico (15 s) |
+| Ciclos | **≥ 10 000** |
+| Temperatura | carga 0–55 °C, descarga −20–55 °C; humedad 5–95 % |
+| Protección | **IP65**; separación termoeléctrica y aislamiento térmico entre celdas; **extinción por aerosol opcional** |
+| Montaje | pared o piso; ruedas opcionales; ≤ 122 kg; ≤ 470 × 895 × 245 mm |
+| Comunicación | **solo CAN** |
+| Certificaciones | **IEC 62619, IEC 60730, IEC 63056, CE (EMC)**, UN38.3, MSDS |
+| Expansión | hasta 30 en paralelo; no mezclar modelos o generaciones |
+| Garantía | **no figura en la ficha** ⚠️ |
+
+- **Compatibilidad:** la ficha dice *"Totalmente compatible con los inversores de baja tensión de GoodWe"*. No declara compatibilidad con SRNE, y es probable que no se comunique (funcionaría por voltaje).
+  - ⚠️ Confirmar si la garantía aplica con un inversor de otra marca.
+- **Lectura:** es la mejor batería del análisis en ciclos, certificaciones y protección. **Con el SRNE solo se justifica** si GoodWe o el vendedor confirman por escrito la compatibilidad y la garantía, y si el precio es ≤ ~Felicity + 1,5 M. Si no, se mantiene la **Felicity**.
+- ⏳ **Pendiente:** precio con IVA y envío; garantía; compatibilidad con el SRNE ASP4865U140-H.
+
