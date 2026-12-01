@@ -439,4 +439,4 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **Si la GreenPoint incluye IVA** (diferencia ~$1 M): **recomendación, Felicity** por precio y garantía de 10 años. Los años 6–10 de garantía valen más o menos lo mismo que la diferencia. La GreenPoint, solo si se prioriza la certificación de seguridad independiente.
 - **Si la GreenPoint es más IVA** (~$11,25 M): Felicity, sin duda.
 - **Pendiente:** confirmar el IVA de la GreenPoint; pedir a Powertek el precio del Black Week; compatibilidad escrita con el SRNE, garantía en Colombia y flete.
-
+- **Envío (2026-12-01):** ~$300 000 para "la otra", que se asume es la Felicity, despachada desde Yumbo ⚠️. Totales: Felicity ≈ $8,75 M frente a GreenPoint ≈ $9,45 M (si incluye IVA y el envío). La diferencia es de ~$0,7 M y **se mantiene la recomendación de la Felicity** por la garantía de 10 años.
