@@ -486,4 +486,4 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   - ⚠️ Confirmar si la garantía aplica con un inversor de otra marca.
 - **Lectura:** es la mejor batería del análisis en ciclos, certificaciones y protección. **Con el SRNE solo se justifica** si GoodWe o el vendedor confirman por escrito la compatibilidad y la garantía, y si el precio es ≤ ~Felicity + 1,5 M. Si no, se mantiene la **Felicity**.
 - ⏳ **Pendiente:** precio con IVA y envío; garantía; compatibilidad con el SRNE ASP4865U140-H.
-
+- **Garantía (2026-12-01):** el propietario informa que la GoodWe Lynx A G4 tiene **10 años de garantía**, igual que la Felicity. Con eso la GoodWe supera técnicamente a la Felicity. La decisión depende de (1) que la garantía aplique con un inversor SRNE, (2) la comunicación con el ASP4865U140-H y (3) el precio. Criterio: vale la pena si (1) se confirma por escrito y cuesta ≤ ~Felicity + 1,5–2 M.
