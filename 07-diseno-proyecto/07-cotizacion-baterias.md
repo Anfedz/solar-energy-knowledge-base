@@ -577,7 +577,13 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 
 - **No se encontró:** qué cubre (reparación o reemplazo, celdas), si garantiza capacidad retenida, ni las exclusiones.
 - **Lectura:** la garantía real de la GreenPoint depende del vendedor: entre **3 y 5 años**, sin documento de fabricante y con el envío a cargo del cliente en al menos un caso. La Felicity tiene una política de fabricante publicada (§13.4): 7 años de reparación o reemplazo más 3 de inspección, y SRNE en su lista oficial de compatibilidad.
-- **Decisión:** se refuerza la **Felicity**. La GreenPoint solo sería comparable si el vendedor entrega **por escrito** 5 años con reemplazo, quién la atiende y quién paga el transporte (122 kg).
+- **Aclaración del propietario (2026-12-02):** la batería que está considerando es la de la ficha oficial de GreenPoint ("Ficha técnica Batería litio Modular 51.2V 280Ah y 314Ah Serie BOX12 – GREENPOINT", jul-2026), la misma revisada en §12. Esa ficha es de la propia marca y dice:
+  - **"Garantía: 5 años (bajo los términos de garantía)"** y **"Garantía estándar de 5 años"**;
+  - **energía procesada de 35 MWh** para la ES-BOX12 MAX+(G)-B04. Probablemente es el límite de garantía: 5 años o 35 MWh, lo que ocurra primero ⚠️. Con el uso estimado de ~2,4–3,3 MWh/año, en 5 años se procesan ~12–17 MWh, así que **el límite no se alcanza**;
+  - la portada dice "carga y descarga continua 1C/1C" (314 A), pero la tabla dice **200 A**. Vale la tabla.
+  - Se toma **5 años** como la garantía de la marca. Los 36 meses de Emergente son la condición de esa tienda. Los "términos de garantía" a los que remite la ficha **no están publicados** ⚠️.
+- **Comparación final de garantía:** Felicity **7 años** de reparación o reemplazo + 3 de inspección (política publicada) frente a GreenPoint **5 años** (según su ficha; términos sin publicar).
+- **Decisión:** se mantiene la **Felicity** (2 años más de cobertura real, política conocida, SRNE en su lista oficial). La GreenPoint queda cerca si el vendedor entrega **por escrito** los términos: 5 años con reemplazo, qué cubre, quién la atiende y quién paga el transporte (122 kg). Su ventaja sigue siendo la certificación IEC 62619/UL1973.
 - **Fuentes:**
   - [Emergente: GreenPoint 16 kWh](https://www.emergente.com.co/producto/bateria-de-litio-para-paneles-solares-16kwh-green-point-51-2v-314ah)
   - [Emergente: GreenPoint 12 V 200 Ah](https://www.emergente.com.co/producto/bateria-de-litio-12v-200ah-lifepo4-greenpoint-2-56kwh)
