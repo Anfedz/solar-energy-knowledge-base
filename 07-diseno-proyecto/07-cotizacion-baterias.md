@@ -520,6 +520,11 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 
 - **Precio:** prácticamente igual (diferencia de $25 000, con o sin IVA). La Felicity subió frente al 2026-12-01 ($7,1 M → $7,5 M + IVA; envío $300 000 → $400 000).
 - **Uso de la casa:** 160 A × ~51 V ≈ 8 kW; el SRNE carga a máximo 140 A y entrega 6,5 kW. Los 200 A de la GreenPoint no aportan nada con este inversor.
+- **Detalle de la corriente (consulta del 2026-12-02):** potencia = V × A. 160 A × 51 V ≈ 8,2 kW; 200 A ≈ 10,2 kW.
+  - Carga: el SRNE limita a 140 A (parámetro 07).
+  - Descarga a 6,5 kW AC (η 93 % → ~7 kW DC): ~136 A a 51 V y ~150 A a 47 V; noche típica (2,5–3,5 kW): ~55–75 A.
+  - Arranques: la Felicity admite 300 A durante 15 s.
+  - El BMS puede reducir el límite con calor o carga baja. Sin cable de comunicación, poner **07 = 80 A** (Apéndice I del manual Felicity).
 - **Recomendación: Felicity**, por los 10 años de garantía al mismo precio. La batería debería durar 12–15 años; con la Felicity, los años 6–10 quedan cubiertos.
 - **La GreenPoint solo si** se le da más peso a la certificación independiente de seguridad (IEC 62619 / UL1973) que a 5 años más de garantía, o si su garantía la atiende alguien más cercano y confiable.
 - **Mitigación para la Felicity:** instalar en un lugar fresco, ventilado y sin sol directo, con piso nivelado, breaker DC de 160 A y tierra (el manual pide < 1 Ω).
