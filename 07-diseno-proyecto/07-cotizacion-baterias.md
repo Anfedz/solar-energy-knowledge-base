@@ -693,3 +693,55 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   - [SIC, concepto 16-45474](https://sedeelectronica.sic.gov.co/sites/default/files/normatividad/Concepto%2016%2045474%2014%2004%2016%20%20Grantia%20Bienes%20Consum_1.pdf)
   - [Ley 1480 de 2011 (Cancillería)](https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/ley_1480_2011.pdf)
 
+### 13.9 Cuadro final: Felicity FLA48314-EU frente a GreenPoint ES-BOX12 MAX+(G)-B04 (2026-12-02)
+**Precio**
+
+| | Felicity (Powertek) | GreenPoint (Cosostenible) |
+|---|---|---|
+| Batería | $6 840 000 + IVA = $8 139 600 | $9 000 000 (IVA incluido) |
+| Envío a Sabanalarga | ~$430 000 (aprox.) | $350 000 |
+| **Total** | **≈ $8 569 600** | **$9 350 000** |
+| Total sin IVA (certificado UPME) | ≈ $7 270 000 | ≈ $7 913 000 |
+| COP por kWh útil | **≈ $0,56 M** | ≈ $0,62 M |
+
+**Garantía**
+
+| | Felicity | GreenPoint |
+|---|---|---|
+| Plazo | 10 años "7+3": años 1–7 reparación o reemplazo; 8–10 solo inspección (política Felicity v5.0) | 5 años (ficha). En la política CM-PO-01 la ES-BOX12 no está nombrada (no listado = 1 año salvo factura) |
+| Quién responde en Colombia | **Powertek** (Cali/Yumbo) | **Cosostenible** (Bogotá), Ley 1480 |
+| Cable de comunicación | No es condición en la política de Felicity | **Obligatorio** para la garantía |
+| Otras condiciones | Tarjeta de garantía + factura de compra e instalación; ventilación | Mantenimiento documentado (si no, 1 año); RETIE o tarjeta CONTE; registro de puesta en marcha; registros del BMS |
+| Transporte del reclamo | Por confirmar (Ley 1480 art. 11: debería ser gratis) | Cliente adelanta; se reembolsa si procede |
+| Exclusiones comunes | Rayos, sobretensiones, mala instalación, abrir la carcasa | Ídem + tierra fuera de RETIE |
+
+**Técnico**
+
+| | Felicity | GreenPoint |
+|---|---|---|
+| Energía / útil | 16 kWh / **15,2 kWh** (DoD ≥ 95 %) | 16,08 kWh / ~14,5–15,3 kWh ⚠️ DoD no declarado |
+| Corriente continua | 160 A (≈ 8,2 kW); pico 300 A durante 15 s | **200 A** (≈ 10,2 kW); pico no declarado |
+| Ciclos | ≥ 8 000 al 90 % → **70 %** al final (≈ 11,2 kWh) | > 8 000 al 90 % → 65 % al final (≈ 10,5 kWh); límite de 35 MWh |
+| Voltajes | Carga 57,6 V; corte 48 V (sin comunicación) | Carga 56,8 V; corte 44,8 V |
+| Temperatura | Carga 0–55 °C; descarga −20–55 °C | Ídem |
+| Comunicación | RS485/CAN; protocolo Pylontech (33 = PYL); **cable a la medida** (pines distintos) | RS485/CAN; protocolo con el SRNE ⚠️ por confirmar (Cosostenible vende SRNE) |
+| Compatibilidad SRNE | **En la lista oficial de Felicity** | "Múltiples marcas" |
+| Monitoreo | Wi-Fi y Bluetooth **incluidos** | Pantalla táctil de 4,3"; Wi-Fi opcional |
+| Protecciones | BMS, breaker, fusible reemplazable, **extinción por aerosol** | BMS; breaker **opcional** |
+| Certificaciones | Solo UN38.3 | **IEC 62619, UL1973 (Intertek)**, CE, CEI 0-21, UN38.3; celdas UL1642 |
+| Instalación / peso | Piso con ruedas, IP21, 121,5 kg, 435 × 880 × 247 mm | Piso con ruedas, 122 kg, 490 × 840 × 247 mm; IP no declarado |
+| Paralelo | Hasta 15 | Hasta 16 |
+
+**Corriente (160 A frente a 200 A) con el SRNE ASP4865U140-H**
+- Potencia = V × A: 160 A × 51,2 V ≈ 8,2 kW; 200 A ≈ 10,2 kW.
+- **El SRNE es el límite:**
+  - carga máxima de 140 A (parámetro 07);
+  - salida de 6,5 kW AC ≈ 7 kW DC → ~136 A a 51 V y **~150 A a 47 V** (batería casi vacía);
+  - el manual del SRNE pide un **breaker DC de 160 A**, así que por ese cable nunca van a pasar 200 A.
+- **Uso real:** noche típica de 2,5–3,5 kW → **55–75 A**. Arranques de compresor: la Felicity aguanta 300 A durante 15 s.
+- **Único caso en que los 200 A dan margen:** el SRNE entregando sus 6,5 kW completos, con la batería casi vacía **y caliente**. El BMS de la Felicity puede reducir el límite con temperatura alta o poca carga. Es improbable con las cargas de la casa.
+- **Sin cable de comunicación**, la Felicity recomienda cargar a 80 A (07 = 80). La GreenPoint debe ir con cable por garantía.
+- **Conclusión:** con este inversor, los 200 A no aportan beneficio práctico.
+
+**Veredicto:** **Felicity**: ~$780 000 menos, más años de garantía (7–10 frente a 5), Powertek responde y SRNE está en la lista oficial. La GreenPoint gana en certificación de seguridad y en el respaldo detallado de Cosostenible. ⏳ Pendiente: certificado de garantía escrito de Powertek y valor final del envío.
+
