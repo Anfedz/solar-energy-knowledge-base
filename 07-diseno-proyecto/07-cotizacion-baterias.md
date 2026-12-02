@@ -427,6 +427,8 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **Compatibilidad con el SRNE:** la ficha dice "compatible con múltiples marcas de inversores", sin lista ⚠️. Pedir confirmación escrita, protocolo y cable.
 
 ### 12.1 Precios recibidos y decisión (2026-12-01)
+> ⚠️ **Precios superados.** Cotizaciones vigentes del 2026-12-02 en §13.3: Felicity **$7 500 000 + IVA + $400 000 de envío = $9 325 000**; GreenPoint **$9 000 000 con IVA + $350 000 = $9 350 000**.
+
 | | Felicity FLA48314-EU (Powertek) | GreenPoint ES-BOX12 MAX+(G)-B04 |
 |---|---|---|
 | Precio | **$7,1 M + IVA ≈ $8,45 M** (el Black Week fue de $6,6 M + IVA ≈ $7,85 M) | **$9 450 000** (⚠️ confirmar si incluye IVA; si no, ≈ $11,25 M) |
@@ -499,7 +501,7 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **A igual precio gana la GoodWe:** 10 años frente a 5 de garantía, ≥ 10 000 ciclos frente a > 8 000 (65 % al final), IEC 62619/60730/63056, IP65 y marca de gama alta.
 - **Decisión:**
   - Si GoodWe confirma por escrito la garantía con un inversor SRNE → **GoodWe** (modo voltaje; probar CAN-PYL).
-  - Si no → **Felicity** (~$8,75 M con envío, 10 años, protocolo Pylontech soportado).
+  - Si no → **Felicity** (~$8,75 M con envío en ese momento; **precio vigente desde el 2026-12-02: $7,5 M + IVA + $400 000 = $9 325 000**, ver §13.3; 10 años (7+3), protocolo Pylontech soportado).
   - La GreenPoint queda en tercer lugar por la garantía de 5 años.
 
 ### 13.3 Cotizaciones finales: Felicity frente a GreenPoint (2026-12-02)
