@@ -562,3 +562,28 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   - [Misma política (Adeo)](https://media.adeo.com/media/5609716/media.pdf)
   - Versión anterior FelicityESS v3.0 (04/2024), que no listaba la FLA-EU: [dura-solar.de](https://dura-solar.de/media/09/c4/1e/1731574553/FelicitySolar-Garantiebedingungen.pdf)
 
+### 13.5 Política de garantía de GreenPoint: búsqueda (2026-12-02)
+- **No hay política de garantía publicada por GreenPoint** ni sitio oficial de la marca. GreenPoint funciona como **marca de importador o distribuidor en Colombia**. Cosostenible dice tener "importación directa" y "garantía de fábrica", sin documento [S].
+- **El fabricante no está identificado.** La línea ES-BOX12 (MAX, MAX+, PLUS) también se vende como GenixGreen y Zwayn (Dongguan), y antes como CNBM/Dawnice. La ficha de rack de GreenPoint menciona un BMS "GenixGreen" ⚠️.
+  - Las fichas del fabricante de la ES-BOX12 MAX dicen "10 años (según términos de garantía)" en una fuente y 5 años en otra [S]. Eso es lo que da la fábrica al importador, no necesariamente lo que el importador da al comprador.
+- **Lo que ofrecen los vendedores colombianos de GreenPoint:**
+
+| Fuente | Producto | Garantía publicada |
+|---|---|---|
+| Ficha ES-BOX12 compartida por el propietario | ES-BOX12 (todas) | **5 años** |
+| [Emergente](https://www.emergente.com.co/producto/bateria-de-litio-para-paneles-solares-16kwh-green-point-51-2v-314ah) | **La misma de 16 kWh / 314 Ah** ($9 530 400 con IVA, antes $10 032 000; envío desde Bogotá) | **36 meses por defectos de fábrica**; "los gastos de envío por garantía corren por cuenta del cliente" |
+| Emergente, Sunny Future, Volxum | Otras GreenPoint de litio (24 V, 48 V rack) | 3 años |
+| Emergente | GreenPoint 12 V 200 Ah | 5 años (7 si se llena el formulario de instalación) |
+
+- **No se encontró:** qué cubre (reparación o reemplazo, celdas), si garantiza capacidad retenida, ni las exclusiones.
+- **Lectura:** la garantía real de la GreenPoint depende del vendedor: entre **3 y 5 años**, sin documento de fabricante y con el envío a cargo del cliente en al menos un caso. La Felicity tiene una política de fabricante publicada (§13.4): 7 años de reparación o reemplazo más 3 de inspección, y SRNE en su lista oficial de compatibilidad.
+- **Decisión:** se refuerza la **Felicity**. La GreenPoint solo sería comparable si el vendedor entrega **por escrito** 5 años con reemplazo, quién la atiende y quién paga el transporte (122 kg).
+- **Fuentes:**
+  - [Emergente: GreenPoint 16 kWh](https://www.emergente.com.co/producto/bateria-de-litio-para-paneles-solares-16kwh-green-point-51-2v-314ah)
+  - [Emergente: GreenPoint 12 V 200 Ah](https://www.emergente.com.co/producto/bateria-de-litio-12v-200ah-lifepo4-greenpoint-2-56kwh)
+  - [Sunny Future: GreenPoint 24 V](https://www.sunnyfuture.co/product/bateria-de-litio-24v-150ah-greenpoint/)
+  - [Volxum: GreenPoint 48 V](https://www.volxumcolombia.com/producto/bateria-de-litio-48v-100ah-greenpoint-5kw/)
+  - [Cosostenible: marca GreenPoint](https://cosostenible.com/marca/greenpoint/)
+  - [Ficha BOX12 (fabricante)](https://cdn.shopify.com/s/files/1/0643/7925/7016/files/BOX12_Series_Datasheet_c9faddac-06a6-41fd-9b8f-15de5775211c.pdf)
+  - [ENF: ES-BOX12 MAX GEN2](https://www.enfsolar.com/pv/storage-system-datasheet/19164)
+
