@@ -621,3 +621,55 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   4. Preguntar **quién atiende la garantía en Colombia** y si incluyen los cables de potencia y de comunicación.
   5. Factura con el IVA discriminado ($1 299 600; recuperable con el certificado UPME ⚠️ contador).
 
+### 13.7 Política de garantía de GreenPoint encontrada: Cosostenible CM-PO-01 (2026-12-02)
+**Quién está detrás:** GreenPoint es la **marca propia de Comercializadora Sostenible S.A.S. (Cosostenible)**, mayorista de Bogotá fundado en 2016. Lanzó GreenPoint en 2019 (baterías de gel) y agregó litio en 2022. Cosostenible **también distribuye SRNE** (inversores HF, HYP y **ASP**) [P: cosostenible.com/nosotros].
+- Publica la **misma ficha ES-BOX12** que compartió el propietario, en la página del producto.
+- Esto corrige §13.5: sí hay una política publicada, en la página de servicio técnico de Cosostenible.
+
+**Documento:** "Política de garantía de productos comercial", código CM-PO-01, versión 01, 18-08-2026 [P: [cosostenible.com/servicio-tecnico](https://cosostenible.com/servicio-tecnico/), botón "Política general de garantías"]. Se rige por la **Ley 1480 de 2011 (Estatuto del Consumidor)**.
+
+**Plazos (matriz §4):**
+
+| Marca | Producto | Vigencia | Tipo |
+|---|---|---|---|
+| GreenPoint | Litio monoblock (12,8 V y 25,6 V) | 3 años | Reparación o cambio |
+| GreenPoint | **Litio rack 51,2 V 100 Ah y 200 Ah** | **5 años** | Reparación o cambio |
+| SRNE | **Litio rack 100 Ah / modular 100 a 314 Ah** | 5 años | Reparación o cambio |
+| SRNE | Inversor cargador HF, HYP, **ASP** | 2 años | Reparación o cambio |
+
+- ⚠️ **La ES-BOX12 modular de GreenPoint no aparece con su nombre en la matriz.** Solo están el rack de GreenPoint y el "modular 100–314 Ah" de SRNE. La política dice que **toda referencia no listada tiene la garantía legal mínima de 1 año, salvo que la factura diga otra cosa**. → **Exigir que la factura diga "garantía 5 años"** para la ES-BOX12 MAX+(G)-B04. Su ficha dice 5 años.
+
+**Qué cubre (§5.1):** diagnóstico, mano de obra y reemplazo de componentes internos (**BMS y celdas** incluidos) hasta devolver las especificaciones de fábrica.
+- **Primero repara.** Cambia la unidad si no es reparable, si la reparación cuesta más del 70 % de su valor, o si la misma falla se repite después de una reparación (en ese caso, cambio o devolución del dinero según el art. 11 de la Ley 1480).
+- §2.6: es falla de calidad cualquier diferencia comprobable con la ficha (por ejemplo, la "capacidad de descarga"). No hay una curva de capacidad garantizada en el tiempo.
+
+**Condiciones que importan para la casa:**
+1. **Cable de comunicación obligatorio (§3.3.3):** "Es requisito indispensable garantizar la comunicación efectiva (cable de datos) entre la batería (BMS) y el inversor". Sin comunicación, los desbalances no se cubren. → Con la GreenPoint **no se puede usar el modo voltaje** sin arriesgar la garantía. Como Cosostenible vende el SRNE ASP, pedir el cable y el protocolo validados.
+2. **Registros del BMS (§3.3.3):** la garantía se anula si el registro interno muestra picos de corriente, temperaturas extremas o voltajes fuera de rango.
+3. **Garantías de más de 12 meses (§2.9):** dependen de demostrar el mantenimiento preventivo y las condiciones ambientales (temperatura, ventilación) del manual. Si no se demuestran, se reducen a **1 año**. → Guardar fotos del sitio de instalación, registros de temperatura y del mantenimiento.
+4. **RETIE e instalador (§3.1, §5.2):** pueden exigir el **certificado de conformidad RETIE** o la memoria de cálculo, y verifican la **matrícula profesional o tarjeta CONTE** del instalador. ⚠️ El sistema de la casa (< 10 kVA) va con declaración de cumplimiento. Confirmar que la aceptan.
+5. **Inicio de la garantía (§2.5):** cuenta desde la **factura de Cosostenible al distribuidor**, salvo que el distribuidor haga el **"Registro de puesta en marcha"** en la web. → Pedir al vendedor que lo registre con el número de serie.
+6. **Bodega (§5.3, §7.1.2):** el distribuidor debe recargar la batería al menos cada 6 meses. Pedir la fecha de fabricación o de última carga, que Cosostenible anota en la factura o en una etiqueta.
+7. **Transporte de garantía (§2.11–2.12):** el cliente envía el equipo a Bogotá **por su cuenta y riesgo**. Si se confirma el defecto, Cosostenible **reembolsa el flete**. Si se niega, el cliente paga ida y vuelta. No cubre desinstalación ni reinstalación (§6).
+8. **Exclusiones (§5.2):** rayos, **sobretensiones de la red**, inundación, incendio externo; tierra ausente o con resistencia fuera de RETIE; protecciones insuficientes; abrir sellos; instalación por personal no calificado.
+9. **Recepción (§7):** revisar la caja antes de firmar la guía. Daños ocultos: reportar en **24 horas** con fotos o video de la apertura.
+10. **Respuesta:** máximo 15 días hábiles por radicado. El reclamo va por el distribuidor o por el formulario web.
+
+**Comparación de garantía, Felicity frente a GreenPoint:**
+
+| | Felicity (Powertek) | GreenPoint (Cosostenible) |
+|---|---|---|
+| Garantía total | 7 años de reparación o reemplazo + 3 de inspección | 5 años de reparación o cambio (⚠️ que la factura lo diga) |
+| Responde | Fabricante chino, a través de Powertek | **Empresa colombiana**, Ley 1480, laboratorio en Bogotá |
+| Cable de comunicación | No es condición de la garantía | **Obligatorio** |
+| Flete del reclamo | Por definir con Powertek | Cliente adelanta; reembolso si procede |
+| Rayos y sobretensiones | Excluidos | Excluidos |
+| Precio total (§13.6) | **≈ $8,57 M** | $9,35 M |
+
+- **Ventaja real de la GreenPoint:** una empresa colombiana responde bajo la Ley 1480, con laboratorio en Bogotá, política detallada y mismo distribuidor que el SRNE.
+- **Desventajas:** 2 años menos; ~$780 000 más cara; la ES-BOX12 no está nombrada en la matriz; muchas condiciones (cable de datos, mantenimiento documentado, RETIE) que pueden reducirla a 1 año.
+- **Recomendación:** se mantiene la **Felicity** por precio y plazo. La GreenPoint es la alternativa sólida si se valora el respaldo local. En ese caso:
+  1. factura con "garantía 5 años";
+  2. registro de puesta en marcha;
+  3. cable de comunicación validado con el SRNE ASP.
+
