@@ -495,10 +495,36 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   - **Criterio:** sin garantía confirmada con el SRNE, no comprar. Con garantía y precio cercano al de la Felicity, es una opción válida en modo voltaje. Si se prefiere lo simple, la Felicity (protocolo Pylontech ya soportado por el SRNE).
 
 ### 13.2 Precios iguales: GoodWe frente a GreenPoint (2026-12-02)
-- El propietario informa que tiene **ambas a $9 300 000**. Se asume que son la GoodWe Lynx A G4 de 16,1 kWh y la GreenPoint ES-BOX12 de 16,08 kWh ⚠️.
+- El propietario informó que tiene **ambas a $9 300 000**. Se asumió que eran la GoodWe Lynx A G4 y la GreenPoint ES-BOX12. ❌ **Corregido:** eran la **GreenPoint y la Felicity** (ver §13.3). La comparación con la GoodWe sigue vigente si se cotiza.
 - **A igual precio gana la GoodWe:** 10 años frente a 5 de garantía, ≥ 10 000 ciclos frente a > 8 000 (65 % al final), IEC 62619/60730/63056, IP65 y marca de gama alta.
 - **Decisión:**
   - Si GoodWe confirma por escrito la garantía con un inversor SRNE → **GoodWe** (modo voltaje; probar CAN-PYL).
   - Si no → **Felicity** (~$8,75 M con envío, 10 años, protocolo Pylontech soportado).
   - La GreenPoint queda en tercer lugar por la garantía de 5 años.
+
+### 13.3 Cotizaciones finales: Felicity frente a GreenPoint (2026-12-02)
+| | **Felicity FLA48314-EU** (Powertek) | **GreenPoint ES-BOX12 MAX+(G)-B04** |
+|---|---|---|
+| Precio | $7 500 000 + IVA (19 %) = $8 925 000 | $9 000 000 con IVA |
+| Envío | $400 000 | $350 000 |
+| **Total con IVA** | **$9 325 000** | **$9 350 000** |
+| Total sin IVA (con certificado UPME) | $7 900 000 | ≈ $7 913 000 (9 M ÷ 1,19 + envío) |
+| Energía / útil | 16 kWh / ≈ 15,2 kWh (95 %) | 16,08 kWh / ≈ 14,5–15,3 kWh (90–95 %) ⚠️ |
+| COP por kWh útil (con IVA) | ≈ $0,61 M | ≈ $0,62 M |
+| **Garantía** | **10 años** | 5 años |
+| Ciclos | ≥ 8 000 al 90 % (70 % al final) | > 8 000 al 90 % (65 % al final) |
+| **Certificaciones** | Solo UN38.3 | **IEC 62619, UL1973 (Intertek)**, CE, CEI 0-21 |
+| Corriente continua | 160 A | 200 A |
+| Seguridad | Extinción por aerosol, breaker, fusible | Breaker opcional |
+| Comunicación con el SRNE | Protocolo Pylontech (33 = PYL) con cable personalizado | "Múltiples marcas", sin lista ⚠️ |
+
+- **Precio:** prácticamente igual (diferencia de $25 000, con o sin IVA). La Felicity subió frente al 2026-12-01 ($7,1 M → $7,5 M + IVA; envío $300 000 → $400 000).
+- **Uso de la casa:** 160 A × ~51 V ≈ 8 kW; el SRNE carga a máximo 140 A y entrega 6,5 kW. Los 200 A de la GreenPoint no aportan nada con este inversor.
+- **Recomendación: Felicity**, por los 10 años de garantía al mismo precio. La batería debería durar 12–15 años; con la Felicity, los años 6–10 quedan cubiertos.
+- **La GreenPoint solo si** se le da más peso a la certificación independiente de seguridad (IEC 62619 / UL1973) que a 5 años más de garantía, o si su garantía la atiende alguien más cercano y confiable.
+- **Mitigación para la Felicity:** instalar en un lugar fresco, ventilado y sin sol directo, con piso nivelado, breaker DC de 160 A y tierra (el manual pide < 1 Ω).
+- **Antes de pagar (cualquiera de las dos):**
+  1. Quién atiende la garantía en Colombia y cómo (¿se envía la batería de 122 kg a Cali?).
+  2. Confirmación escrita de compatibilidad con el SRNE ASP4865U140-H y, si es posible, el cable de comunicación incluido.
+  3. Factura con IVA discriminado. El IVA se podría recuperar con el certificado UPME (devolución hasta 5 años después, ver `02-marco-legal-y-regulatorio/incentivos-tributarios-upme.md`) ⚠️ consultar con contador.
 
