@@ -673,3 +673,23 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   2. registro de puesta en marcha;
   3. cable de comunicación validado con el SRNE ASP.
 
+### 13.8 Garantía de la Felicity: la atiende Powertek (2026-12-02)
+- **El propietario informa:** Powertek dice que **ellos cubren la garantía** de la Felicity.
+- **Implicaciones:**
+  - **Hay un responsable en Colombia** (Powertek, Cali/Yumbo). Se iguala la ventaja de "respaldo local" de la GreenPoint (§13.7).
+  - **Ley 1480 de 2011:**
+    - art. 10: ante el consumidor responden **solidariamente el productor y el proveedor**, así que Powertek como vendedor responde;
+    - art. 11, num. 1: la garantía legal incluye la "**reparación totalmente gratuita de los defectos del bien, así como su transporte, de ser necesario**, y el suministro oportuno de los repuestos"; si no admite reparación, reposición o devolución del dinero [P: SIC, conceptos 14-23249 y 16-45474; Ley 1480 art. 11].
+  - El plazo que ofrezca Powertek por escrito es el que se puede exigir; sin plazo escrito rige el mínimo legal (1 año para bienes nuevos ⚠️ verificar art. 8).
+- **Pedir por escrito (en la factura o en un certificado de garantía de Powertek):**
+  1. **Plazo:** ¿10 años completos o "7+3" como la política de Felicity (años 8–10 solo inspección)?
+  2. **Qué incluye:** reparación o reemplazo, celdas y BMS, y si reemplazan la batería completa si falla.
+  3. **Transporte del reclamo** (122 kg Sabanalarga ↔ Cali): según el art. 11 de la Ley 1480 debería ser gratuito; que lo confirmen.
+  4. **Tiempo de respuesta** y si prestan una batería mientras reparan.
+  5. Condiciones de instalación que exigen (tierra, DPS, breaker, ventilación, cable de comunicación o no).
+- **Comparación con esto:** Felicity (Powertek responde, 7–10 años, ≈ $8,57 M) frente a GreenPoint (Cosostenible responde, 5 años con letra pequeña, $9,35 M). **Se refuerza la Felicity.**
+- **Fuentes:**
+  - [SIC, concepto 14-23249](https://sedeelectronica.sic.gov.co/sites/default/files/normatividad/Concepto_14-23249.pdf)
+  - [SIC, concepto 16-45474](https://sedeelectronica.sic.gov.co/sites/default/files/normatividad/Concepto%2016%2045474%2014%2004%2016%20%20Grantia%20Bienes%20Consum_1.pdf)
+  - [Ley 1480 de 2011 (Cancillería)](https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/ley_1480_2011.pdf)
+
