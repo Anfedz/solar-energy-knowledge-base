@@ -534,7 +534,7 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   3. Factura con IVA discriminado. El IVA se podría recuperar con el certificado UPME (devolución hasta 5 años después, ver `02-marco-legal-y-regulatorio/incentivos-tributarios-upme.md`) ⚠️ consultar con contador.
 
 ### 13.4 Política de garantía oficial de Felicity y lista de compatibilidad (2026-12-02)
-**Compatibilidad:** la lista oficial de Felicity (imagen compartida por el propietario, pág. 9/10) incluye **SRNE** entre los inversores compatibles con sus baterías LiFePO4 de **bajo voltaje** (48 V), junto con Deye, Growatt, Victron, GoodWe, Voltronic, Must, entre otros ✅. No especifica el modelo ASP ni el cable; el protocolo sigue siendo Pylontech (33 = PYL).
+**Compatibilidad:** la lista oficial de Felicity (imagen compartida por el propietario, pág. 9/10) incluye **SRNE** entre los inversores compatibles con sus baterías LiFePO4 de **bajo voltaje** (48 V), junto con Deye, Growatt, Victron, GoodWe, Voltronic, MPP Solar y Sungrow, entre otros ✅. No especifica el modelo ASP ni el cable; el protocolo sigue siendo Pylontech (33 = PYL).
 
 **Garantía:** *FelicitySolar Warranty Policy* v5.0 (10/06/2025), Guangzhou Felicity Solar Technology Co., Ltd. [P]
 - **Plazo:** la serie **FLA-EU 48V** (incluye la FLA48314-EU) tiene **"10 years (7+3)"**: 10 años desde la instalación, pero **no más de 10 años y 3 meses desde la entrega** desde la fábrica o el almacén de ultramar.
