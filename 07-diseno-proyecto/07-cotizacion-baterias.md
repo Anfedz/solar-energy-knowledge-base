@@ -308,12 +308,12 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 | Comunicación | RS485 / CAN; Wi-Fi y Bluetooth incorporados |
 | Protección | BMS, breaker, **fusible externo reemplazable**, **extinción de incendios por aerosol**; IP21 |
 | Instalación | **En el piso, con ruedas**; 121,5 kg; 435 × 880 × 247 mm |
-| Garantía | **10 años**, según la política de garantía de Felicity |
+| Garantía | **10 años (7+3)** según la política de Felicity v5.0: reparación o reemplazo en los años 1–7 y solo inspección gratuita en los años 8–10 (ver §13.4) |
 | Certificación | **Solo UN38.3** ⚠️ (no figuran IEC 62619 ni UL) |
 | Expansión | hasta 15 en paralelo (240 kWh) |
 
 ### 10.2 Compatibilidad con el SRNE ASP4865U140-H
-- El manual **no trae lista de inversores compatibles** ni selección de protocolo en pantalla. Felicity indica en otros documentos que usa **protocolo Pylontech**. El SRNE admite **PYL** (parámetro 33, página 48 del PDF de su manual).
+- El manual **no trae lista de inversores compatibles** ni selección de protocolo en pantalla. ✅ **Actualización (2026-12-02):** la lista oficial de compatibilidad de Felicity ("Inverter Compatibility List", pág. 9/10 de un documento de Felicity compartido por el propietario) **incluye SRNE** entre los inversores compatibles con sus baterías LiFePO4 de bajo voltaje. Felicity indica en otros documentos que usa **protocolo Pylontech**. El SRNE admite **PYL** (parámetro 33, página 48 del PDF de su manual).
 - **Los pines del conector no coinciden** (manual Felicity, pág. 16; manual SRNE, sección 6.4, pág. 56 del PDF), así que hace falta un **cable personalizado**:
 
 | Señal | Batería Felicity (RJ45) | SRNE ASP (RJ45) |
@@ -511,7 +511,7 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 | Total sin IVA (con certificado UPME) | $7 900 000 | ≈ $7 913 000 (9 M ÷ 1,19 + envío) |
 | Energía / útil | 16 kWh / ≈ 15,2 kWh (95 %) | 16,08 kWh / ≈ 14,5–15,3 kWh (90–95 %) ⚠️ |
 | COP por kWh útil (con IVA) | ≈ $0,61 M | ≈ $0,62 M |
-| **Garantía** | **10 años** | 5 años |
+| **Garantía** | **10 años (7+3)**: 7 años efectivos (§13.4) | 5 años |
 | Ciclos | ≥ 8 000 al 90 % (70 % al final) | > 8 000 al 90 % (65 % al final) |
 | **Certificaciones** | Solo UN38.3 | **IEC 62619, UL1973 (Intertek)**, CE, CEI 0-21 |
 | Corriente continua | 160 A | 200 A |
@@ -525,11 +525,40 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   - Descarga a 6,5 kW AC (η 93 % → ~7 kW DC): ~136 A a 51 V y ~150 A a 47 V; noche típica (2,5–3,5 kW): ~55–75 A.
   - Arranques: la Felicity admite 300 A durante 15 s.
   - El BMS puede reducir el límite con calor o carga baja. Sin cable de comunicación, poner **07 = 80 A** (Apéndice I del manual Felicity).
-- **Recomendación: Felicity**, por los 10 años de garantía al mismo precio. La batería debería durar 12–15 años; con la Felicity, los años 6–10 quedan cubiertos.
+- **Recomendación: Felicity**, por la garantía más larga al mismo precio. ⚠️ Según la política oficial (§13.4), son **7 años efectivos** (los años 8–10 solo cubren inspección), no 10. La batería debería durar 12–15 años; con la Felicity, los años 6–10 quedan cubiertos.
 - **La GreenPoint solo si** se le da más peso a la certificación independiente de seguridad (IEC 62619 / UL1973) que a 5 años más de garantía, o si su garantía la atiende alguien más cercano y confiable.
 - **Mitigación para la Felicity:** instalar en un lugar fresco, ventilado y sin sol directo, con piso nivelado, breaker DC de 160 A y tierra (el manual pide < 1 Ω).
 - **Antes de pagar (cualquiera de las dos):**
   1. Quién atiende la garantía en Colombia y cómo (¿se envía la batería de 122 kg a Cali?).
   2. Confirmación escrita de compatibilidad con el SRNE ASP4865U140-H y, si es posible, el cable de comunicación incluido.
   3. Factura con IVA discriminado. El IVA se podría recuperar con el certificado UPME (devolución hasta 5 años después, ver `02-marco-legal-y-regulatorio/incentivos-tributarios-upme.md`) ⚠️ consultar con contador.
+
+### 13.4 Política de garantía oficial de Felicity y lista de compatibilidad (2026-12-02)
+**Compatibilidad:** la lista oficial de Felicity (imagen compartida por el propietario, pág. 9/10) incluye **SRNE** entre los inversores compatibles con sus baterías LiFePO4 de **bajo voltaje** (48 V), junto con Deye, Growatt, Victron, GoodWe, Voltronic, Must, entre otros ✅. No especifica el modelo ASP ni el cable; el protocolo sigue siendo Pylontech (33 = PYL).
+
+**Garantía:** *FelicitySolar Warranty Policy* v5.0 (10/06/2025), Guangzhou Felicity Solar Technology Co., Ltd. [P]
+- **Plazo:** la serie **FLA-EU 48V** (incluye la FLA48314-EU) tiene **"10 years (7+3)"**: 10 años desde la instalación, pero **no más de 10 años y 3 meses desde la entrega** desde la fábrica o el almacén de ultramar.
+- **Qué cubre cada tramo (§2.2):**
+  - **Año 1:** si fallan las celdas, se **reemplazan por nuevas**.
+  - **Años 2–7:** **reparación**; si no se logra, **reemplazo**.
+  - **Años 8–10:** **solo inspección gratuita**, sin mano de obra ni repuestos (en Nigeria sí son gratis; en Colombia no).
+  - **Lectura:** la garantía efectiva es de **7 años**, frente a 5 de la GreenPoint. La ventaja real es de 2 años, no de 5.
+- **No promete capacidad retenida:** la política cubre "defectos". No dice "70 % a los 10 años" ni un límite de MWh. La pérdida normal de capacidad probablemente no se considera defecto ⚠️.
+- **Forma de reemplazo:** Felicity elige si repara en fábrica, repara en un centro local o cambia por un equipo "de valor equivalente según modelo y **edad**". El resto de la garantía pasa al equipo de reemplazo.
+- **Cómo reclamar:** a través del **proveedor** (Powertek), con la **tarjeta de garantía**, la **factura de compra e instalación** y la **puesta en marcha completada**. El proveedor envía el formulario a Felicity o a su socio autorizado. Felicity se reserva "la interpretación final".
+- **Exclusiones relevantes para la casa:**
+  - abrir la carcasa sin autorización, daño en el transporte;
+  - instalación o puesta en marcha incorrecta, no seguir el manual;
+  - **ventilación insuficiente**;
+  - **fuerza mayor: rayos, sobretensión, tormenta, incendio** → instalar **DPS** en DC y AC y una buena puesta a tierra (el manual pide < 1 Ω). En la costa, con tormentas eléctricas, esta exclusión pesa.
+- **Implicaciones:**
+  1. Pedir a Powertek la **fecha de fabricación o despacho**: si la batería lleva meses en bodega, el plazo se acorta (límite de 10 años y 3 meses desde la entrega).
+  2. Guardar la tarjeta de garantía, la factura y la constancia de instalación por un técnico (fecha de puesta en marcha).
+  3. Preguntar si Powertek o Felicity tienen centro de servicio en Colombia, o si hay que enviar 122 kg a Cali o a China.
+- **Comparación actualizada con la GreenPoint (mismo precio, ≈ $9,33–9,35 M):** Felicity 7 años efectivos y compatibilidad SRNE oficial, frente a GreenPoint 5 años y certificación IEC 62619/UL1973. **Se mantiene la Felicity**, con menor margen. ⏳ Pedir el documento de garantía de la GreenPoint para comparar condiciones (cobertura de celdas, capacidad retenida, quién atiende).
+- **Fuentes:**
+  - [FelicitySolar Warranty Policy v5.0 (Skansol)](https://usercontent.one/wp/www.skansol.dk/wp-content/uploads/2025/10/FelicitySolar-Warranty-Policy-%E3%80%9020251028%E3%80%91.pdf?media=1757965295)
+  - [Misma política (Axilogi)](https://download.axilogi.com/felicity/other/FelicitySolar_Warranty_Policy.pdf)
+  - [Misma política (Adeo)](https://media.adeo.com/media/5609716/media.pdf)
+  - Versión anterior FelicityESS v3.0 (04/2024), que no listaba la FLA-EU: [dura-solar.de](https://dura-solar.de/media/09/c4/1e/1731574553/FelicitySolar-Garantiebedingungen.pdf)
 
