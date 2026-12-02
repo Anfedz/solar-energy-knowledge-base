@@ -494,3 +494,11 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   4. **Confirmar con GoodWe:** garantía con inversor SRNE, manual (pines y voltajes) y monitoreo propio (app SEMS).
   - **Criterio:** sin garantía confirmada con el SRNE, no comprar. Con garantía y precio cercano al de la Felicity, es una opción válida en modo voltaje. Si se prefiere lo simple, la Felicity (protocolo Pylontech ya soportado por el SRNE).
 
+### 13.2 Precios iguales: GoodWe frente a GreenPoint (2026-12-02)
+- El propietario informa que tiene **ambas a $9 300 000**. Se asume que son la GoodWe Lynx A G4 de 16,1 kWh y la GreenPoint ES-BOX12 de 16,08 kWh ⚠️.
+- **A igual precio gana la GoodWe:** 10 años frente a 5 de garantía, ≥ 10 000 ciclos frente a > 8 000 (65 % al final), IEC 62619/60730/63056, IP65 y marca de gama alta.
+- **Decisión:**
+  - Si GoodWe confirma por escrito la garantía con un inversor SRNE → **GoodWe** (modo voltaje; probar CAN-PYL).
+  - Si no → **Felicity** (~$8,75 M con envío, 10 años, protocolo Pylontech soportado).
+  - La GreenPoint queda en tercer lugar por la garantía de 5 años.
+
