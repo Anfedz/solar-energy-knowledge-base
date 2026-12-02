@@ -427,7 +427,7 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **Compatibilidad con el SRNE:** la ficha dice "compatible con múltiples marcas de inversores", sin lista ⚠️. Pedir confirmación escrita, protocolo y cable.
 
 ### 12.1 Precios recibidos y decisión (2026-12-01)
-> ⚠️ **Precios superados.** Cotizaciones vigentes del 2026-12-02 en §13.3: Felicity **$7 500 000 + IVA + $400 000 de envío = $9 325 000**; GreenPoint **$9 000 000 con IVA + $350 000 = $9 350 000**.
+> ⚠️ **Precios superados.** Cotizaciones vigentes del 2026-12-02 en §13.6: Felicity FLA48314-EU **$6 840 000 + IVA + ~$430 000 de envío ≈ $8 569 600**; GreenPoint **$9 000 000 con IVA + $350 000 = $9 350 000**.
 
 | | Felicity FLA48314-EU (Powertek) | GreenPoint ES-BOX12 MAX+(G)-B04 |
 |---|---|---|
@@ -501,10 +501,12 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **A igual precio gana la GoodWe:** 10 años frente a 5 de garantía, ≥ 10 000 ciclos frente a > 8 000 (65 % al final), IEC 62619/60730/63056, IP65 y marca de gama alta.
 - **Decisión:**
   - Si GoodWe confirma por escrito la garantía con un inversor SRNE → **GoodWe** (modo voltaje; probar CAN-PYL).
-  - Si no → **Felicity** (~$8,75 M con envío en ese momento; **precio vigente desde el 2026-12-02: $7,5 M + IVA + $400 000 = $9 325 000**, ver §13.3; 10 años (7+3), protocolo Pylontech soportado).
+  - Si no → **Felicity** (~$8,75 M con envío en ese momento; **precio vigente del 2026-12-02: $6 840 000 + IVA + ~$430 000 ≈ $8 569 600**, ver §13.6; 10 años (7+3), protocolo Pylontech soportado).
   - La GreenPoint queda en tercer lugar por la garantía de 5 años.
 
 ### 13.3 Cotizaciones finales: Felicity frente a GreenPoint (2026-12-02)
+> ⚠️ El precio de la Felicity de esta tabla ($7,5 M + IVA + $400 000) fue **superado** el mismo día por la cotización de §13.6 ($6 840 000 + IVA + ~$430 000).
+
 | | **Felicity FLA48314-EU** (Powertek) | **GreenPoint ES-BOX12 MAX+(G)-B04** |
 |---|---|---|
 | Precio | $7 500 000 + IVA (19 %) = $8 925 000 | $9 000 000 con IVA |
@@ -594,4 +596,28 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   - [Cosostenible: marca GreenPoint](https://cosostenible.com/marca/greenpoint/)
   - [Ficha BOX12 (fabricante)](https://cdn.shopify.com/s/files/1/0643/7925/7016/files/BOX12_Series_Datasheet_c9faddac-06a6-41fd-9b8f-15de5775211c.pdf)
   - [ENF: ES-BOX12 MAX GEN2](https://www.enfsolar.com/pv/storage-system-datasheet/19164)
+
+### 13.6 Precio actualizado de la Felicity (2026-12-02)
+- **Cotización recibida por el propietario:** "FLA48314-EU 16KWH 48V 8000 CICLOS 90% DOD FELICITY SOLAR **$6.840.000 + IVA**". Envío a Sabanalarga **~$430 000** (aproximado).
+- Reemplaza la cifra de $7,5 M + IVA + $400 000 de §13.3.
+
+| | **Felicity FLA48314-EU** | GreenPoint ES-BOX12 MAX+(G)-B04 |
+|---|---|---|
+| Precio | $6 840 000 + IVA (19 %) = $8 139 600 | $9 000 000 con IVA |
+| Envío | ~$430 000 | $350 000 |
+| **Total con IVA** | **≈ $8 569 600** | **$9 350 000** |
+| Total sin IVA (certificado UPME) | ≈ $7 270 000 | ≈ $7 913 000 |
+| COP por kWh útil (con IVA) | **≈ $0,56 M** (15,2 kWh) | ≈ $0,62 M (~15 kWh) |
+| Garantía | **7 años** de reparación o reemplazo + 3 de inspección (política publicada) | 5 años (ficha; términos sin publicar) |
+| Compatibilidad con el SRNE | **En la lista oficial de Felicity** | "Múltiples marcas" |
+| Certificaciones | UN38.3 | **IEC 62619, UL1973** |
+
+- **La Felicity sale ~$780 000 más barata** (≈ 8 %), con más garantía y compatibilidad oficial con el SRNE.
+- **Recomendación: Felicity FLA48314-EU.** La única ventaja de la GreenPoint es la certificación de seguridad.
+- **Antes de pagar:**
+  1. Confirmar que el precio es de la **FLA48314-EU** (de piso, con ruedas, 160 A).
+  2. Confirmar el **valor final del envío** (~$430 000 aproximado) y si incluye entrega en la casa (122 kg).
+  3. Pedir la **fecha de fabricación o despacho** (la garantía vence a los 10 años y 3 meses de la entrega desde fábrica).
+  4. Preguntar **quién atiende la garantía en Colombia** y si incluyen los cables de potencia y de comunicación.
+  5. Factura con el IVA discriminado ($1 299 600; recuperable con el certificado UPME ⚠️ contador).
 
