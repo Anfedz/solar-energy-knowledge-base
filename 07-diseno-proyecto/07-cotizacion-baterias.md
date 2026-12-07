@@ -839,3 +839,30 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **Hora y fecha:** parámetro **54** (fecha, formato año/mes/día, AA:MM:DD, rango 00:01:01–99:12:31) y **55** (hora HH:MM:SS, 24 h).
   - Botones: SET entra o sale del menú; DOWN y UP pasan de opción; ENTER confirma o entra a la opción. El parámetro 00 = ESC sale.
 
+### 14.3 Pantallas informativas del SRNE ASP4865U140-H (manual V1.1, §5.1) [P]
+Se pasa de una página a otra con UP/DOWN. Posiciones en la pantalla: arriba izquierda **FV** · arriba derecha **red** · abajo izquierda **batería** · abajo derecha **casa (carga)** · recuadro inferior **general**.
+
+| Pág. | FV | Batería | Red | Casa | General |
+|---|---|---|---|---|---|
+| 1 | Voltaje FV | Voltaje batería | Voltaje red | Voltaje salida | Hora |
+| 2 | Corriente FV | Corriente batería | Corriente red | Corriente salida | Fecha |
+| 3 | Potencia FV | Voltaje batería (según manual) | Potencia de entrada de red | Potencia activa (W) | Generación FV total acumulada |
+| 4 | Energía FV del día | Según manual "corriente"; en la pantalla real sale el **% (SOC)** | Energía de red que cargó la batería en el día | Potencia aparente (kVA) | Consumo total acumulado de la casa |
+| 5 | Temperatura disipador FV | Temperatura disipador inversor | Frecuencia red | Frecuencia salida | Dirección RS485 |
+| 6 | Voltaje nominal circuito abierto | Voltaje nominal batería | Voltaje del bus DC | Frecuencia nominal | Versión de software |
+| 7 | Corriente máx. de carga FV | Corriente máx. de carga batería | Corriente máx. de carga desde red | Potencia activa total | — |
+| 8 | — | — | — | Potencia aparente total | — |
+
+- **LEDs:**
+  - AC/INV (verde): fijo = salida por bypass de red; titilando = salida del inversor.
+  - CHARGE (amarillo): fijo = carga completa; titilando = cargando.
+  - FAULT (rojo): fijo = falla nivel 1; titilando = falla nivel 2.
+- **Textos de estado:**
+  - PV LOAD: los paneles alimentan la casa.
+  - PV CHG: los paneles cargan la batería.
+  - AC CHG: la red carga la batería.
+  - BATT FIRST = SBU; SOLAR FIRST = SUB; MAINS FIRST = UTI.
+  - BYPASS: la casa va directo de la red.
+  - ECO: ahorro de energía.
+- ⚠️ En la tabla del manual, la columna de batería de las páginas 3 y 4 no coincide con lo que se vio en pantalla el 2026-12-07 (la página 4 mostró 26 %). Confirmar en la práctica.
+
