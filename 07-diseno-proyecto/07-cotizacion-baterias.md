@@ -745,3 +745,63 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 
 **Veredicto:** **Felicity**: ~$780 000 menos, más años de garantía (7–10 frente a 5), Powertek responde y SRNE está en la lista oficial. La GreenPoint gana en certificación de seguridad y en el respaldo detallado de Cosostenible. ⏳ Pendiente: certificado de garantía escrito de Powertek y valor final del envío.
 
+## 14. Operación con batería prestada y comunicación BMS (2026-12-07)
+**Lo que informó el propietario:**
+- Hoy activó la **comunicación inversor ↔ batería**. Antes trabajaba solo por voltaje.
+- A las **7 am la batería estaba en 14 %** y saltó la alerta de **bajo voltaje** (undervolt).
+- Ajustes que hizo: **bajó el voltaje mínimo** y puso el **nivel mínimo de carga en 20 %** (⚠️ no dijo en qué parámetro).
+- La batería es **prestada**.
+
+**Batería prestada (foto):** **GreenPoint "Lithium Battery for Energy Storage" 51,2 V 200 Ah 10 240 Wh**, de rack (equivale a la ESS-KS6-16200 de §9: 150 A, ≥ 6 000 ciclos al 80 %).
+- Cable de comunicación amarillo (RJ45) en el puerto **RS485**. Otro cable amarillo cerca del puerto DRY.
+- Borne de **tierra de la batería sin cable** visible ⚠️.
+
+**Lectura de la pantalla del SRNE** (mapa de páginas del manual, sección 5.1):
+
+| Pág. | Lo que muestra | Lectura |
+|---|---|---|
+| 1 | FV 252 V; red 121 V; batería 51,9 V; salida 120 V; hora **18:42:02** | Si las fotos son de la mañana, **el reloj sigue mal** (parámetros 54 y 55) |
+| 2 | FV2 2,7 A; red 0,0 A; batería 0 A; carga L2 2,1 A; fecha ilegible ("64.13.28") | Revisar la fecha |
+| 3 | FV 0,7 kW; red 0,0 kW; batería 51,9 V; carga 1,2 kW; **FV acumulada 96,8 kWh** | ≈ 5,7 kWh/día desde el 20-nov ⚠️, coherente con un sistema sin inyección ni batería (~70 % de la FV se pierde) |
+| 4 | FV hoy 2,1 kWh; **red cargando la batería hoy 0,6 kWh**; batería **20 %**; carga 1,2 kVA; consumo acumulado 97,0 kWh | **La red está cargando la batería** (06 ≠ OSO) |
+| 5 | Disipador FV 43 °C; **disipador del inversor 52 °C**; 60 Hz; RS485 Id 1 | Los 52 °C son del **inversor**, no de la batería (límite 90 °C). Normal |
+| 6 | 550 V; 257 V (bus); 48 V; firmware 8.20.14 | Datos nominales |
+| 7 | **Carga máx. FV 140 A; red 80 A; batería 140 A**; 1,5 kW; SIG | 07 = 140 A; 28 = 80 A |
+| (otra) | Batería **42 Ah** con iconos LFP y FULL | El inversor **lee el BMS**: 42 Ah de 200 ≈ 21 %. Comunicación funcionando ✅ |
+
+- En todas las pantallas aparece **"BATT FIRST"**: el modo de salida ya está en **SBU** ✅ (la casa usa FV → batería → red).
+
+**Qué pasó en la noche:**
+- Sin comunicación, el paso a la red dependía del parámetro **04** (por defecto **43,6 V**), un voltaje casi de batería vacía para LFP 16S.
+- La casa siguió usando la batería hasta ~14 %, y la caída de voltaje con carga disparó la alarma (14 = 44 V por defecto).
+- Si la batería estaba llena al anochecer, la casa usó **~8,8 kWh** (86 % × 10,24) entre la tarde y las 7 am ⚠️ (falta el % del anochecer). Coincide con el consumo nocturno estimado en §6 y §9.2.
+- **Bajar el voltaje mínimo no es la solución**: la alarma protegía la batería. La solución es que el paso a la red lo decida el **% de carga** (61/62), que ahora sí funciona con el BMS comunicado.
+
+**Ajustes recomendados (SRNE ASP4865U140-H, manual V1.1, sección 5.2):**
+
+| Parám. | Qué hace | Recomendado | Por qué |
+|---|---|---|---|
+| 01 | Modo de salida | **SBU** (ya está) | FV → batería → red |
+| 06 | Fuente de carga | **OSO** (solo FV) | Hoy la red cargó 0,6 kWh; no tiene sentido comprar energía de la red para guardarla (sin inyección). Excepción: si se anuncia un corte largo |
+| 07 | Corriente máx. de carga | **100 A** (0,5C de 200 Ah). Con la Felicity de 314 Ah: 120–140 A | Carga más suave; con el sol de 9 am–3 pm se llena igual. El BMS puede pedir menos |
+| 08 / 32 / 33 | Tipo / comunicación / protocolo | L16 / 485 (el cable está en RS485) / el que ya funciona | No cambiar si el % se ve bien |
+| **61** | % para pasar a la red | **25 %** | Reserva para cortes (frecuentes, de 1 a 4 h): ~2,5 kWh alcanzan para nevera, congelador, módem y luces durante 5–8 h |
+| **62** | % para volver a la batería | **50 %** | Con 100 % (por defecto), en la mañana la casa sigue en la red hasta que la batería se llene. Con 50 %, la FV alimenta la casa antes. La brecha de 25 % evita ir y venir |
+| 58 | % de alarma | **15 %** | Solo se alcanza en un corte |
+| 59 | % de corte de descarga | **10 %** | Protege la batería durante un corte largo |
+| 60 | % de fin de carga | **100 %** | El LFP necesita llenarse para que el BMS equilibre y recalibre el % |
+| 04 / 05 | Paso por voltaje (respaldo si falla la comunicación) | **48,0 V / 53,6 V** | El 43,6 V por defecto deja vaciar la batería |
+| 14 | Alarma de bajo voltaje | **47,2 V** | |
+| 12 / 13 | Corte con retardo | **46,0 V / 10 s** | |
+| 15 | Corte inmediato | **45,2 V** | Por encima del corte del BMS (~44,8 V), para que el inversor apague antes que la batería |
+| 35 | Recuperación tras bajo voltaje | **51,2 V** | |
+| 54 / 55 | Fecha / hora | Ajustar | El reloj parece desajustado |
+
+- ⚠️ Orden: 61 (25 %) > 58 (15 %) > 59 (10 %), y 14 > 12 > 15. Los valores de voltaje son referencias para LFP 16S. Con la batería propia, usar los de su manual.
+- Si el "20 %" que puso el propietario quedó en el **59** (corte), la batería se apaga a 20 % sin pasar a la red. Debe ir en el **61**.
+
+**Otros hallazgos:**
+- **Poner a tierra la batería** (borne con símbolo de tierra, cable ≥ 4 mm² hacia la barra de tierra). Lo exigen el manual y las garantías.
+- **Para la compra:** si una noche consume ~9 kWh, una batería de 10 kWh no termina la noche con reserva. Con la **Felicity de 16 kWh** (15,2 kWh útiles) esa noche terminaría en ~40 %. Esto confirma la elección de 16 kWh.
+- Con la Felicity se aplica la misma lógica de % (61/62/58/59/60), con 32 = CAN o 485 y 33 = PYL y el cable a la medida (§10.2).
+
