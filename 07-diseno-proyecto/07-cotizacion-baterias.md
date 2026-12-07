@@ -805,3 +805,21 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
 - **Para la compra:** si una noche consume ~9 kWh, una batería de 10 kWh no termina la noche con reserva. Con la **Felicity de 16 kWh** (15,2 kWh útiles) esa noche terminaría en ~40 %. Esto confirma la elección de 16 kWh.
 - Con la Felicity se aplica la misma lógica de % (61/62/58/59/60), con 32 = CAN o 485 y 33 = PYL y el cable a la medida (§10.2).
 
+### 14.1 Ajuste por objetivo del propietario: sin reserva para cortes (2026-12-07)
+- **Lo que observó:** con 61 = 25 % y 62 = 50 %, el inversor pasó a la red (pantalla "BYPASS", batería 21 % cargando desde la FV, casa 0,5 kVA desde la red). En modo red, la casa queda en la red y la FV solo carga la batería **hasta que llega al 62**.
+- **Objetivo del propietario:**
+  - Ahora casi no hay cortes.
+  - La batería es para **apoyar la FV de día y cubrir la noche**, y debe **llegar llena a la noche**.
+  - No quiere que la casa use la red mientras la batería se carga.
+- **Corrección de la recomendación:** con poca reserva, el 62 debe quedar **apenas por encima del 61**. Así la casa vuelve a FV + batería en cuanto hay sol.
+- **Nuevos valores:** **61 = 15 %, 62 = 20 %, 58 = 12 %, 59 = 10 %, 60 = 100 %** (orden 62 > 61 > 58 > 59).
+  - Con la batería en 21 % y 62 = 20 %, el inversor vuelve de inmediato a FV + batería.
+  - En SBU, si la FV no alcanza (mañana temprano o nublado), el faltante sale de la batería hasta llegar al 61. Ahí pasa a la red, y vuelve cuando la FV la sube al 62.
+  - En días nublados puede alternar varias veces entre red y batería (brecha de 5 %). Es inofensivo.
+  - Ningún modo del SRNE mezcla red + FV para la casa y además descarga la batería de noche: SUB y UTI no usan la batería salvo en cortes. **SBU es el modo correcto.**
+- **Cuando vuelvan los cortes frecuentes:** subir el 61 a 20–25 % y el 62 a 30–35 %.
+- **Otras observaciones de las fotos:**
+  - El contador de "red cargando la batería hoy" siguió en 0,6 kWh, así que 06 = OSO está funcionando ✅.
+  - FV del día 3,9 kWh; consumo acumulado 99,0 kWh.
+  - El reloj marcaba 21:44 de día ⚠️: sigue desajustado.
+
