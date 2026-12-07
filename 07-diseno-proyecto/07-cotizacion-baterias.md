@@ -823,3 +823,19 @@ Documentos compartidos por el propietario: ficha técnica FLA-EU y manual del us
   - FV del día 3,9 kWh; consumo acumulado 99,0 kWh.
   - El reloj marcaba 21:44 de día ⚠️: sigue desajustado.
 
+### 14.2 Configuración final según el objetivo "no consumir de la red" (2026-12-07)
+- **Objetivo:**
+  - La batería es **para la noche**, no para cortes.
+  - Si hay apagón de día, están los paneles.
+  - **La red solo entra cuando la batería no dé abasto.**
+- **Configuración:**
+  - 01 = SBU;
+  - 06 = OSO;
+  - 60 = 100 %;
+  - **61 = 10 %, 62 = 15 %, 58 = 8 %, 59 = 5 %** (orden 62 > 61 > 58 > 59).
+  - La anterior (15/20) también sirve; 10/15 aprovecha ~0,5 kWh más por noche con la batería de 10,24 kWh.
+- El LFP tolera bien bajar al 10 %. El 60 = 100 % recalibra el % del BMS cada día.
+- **Manual SRNE, sección 5.2:** "When the battery communicate with inverter, the voltage setting is useless". Con el BMS comunicado mandan los parámetros de %, y los de voltaje (04/05/12/14/15/35) no actúan.
+- **Hora y fecha:** parámetro **54** (fecha, formato año/mes/día, AA:MM:DD, rango 00:01:01–99:12:31) y **55** (hora HH:MM:SS, 24 h).
+  - Botones: SET entra o sale del menú; DOWN y UP pasan de opción; ENTER confirma o entra a la opción. El parámetro 00 = ESC sale.
+
