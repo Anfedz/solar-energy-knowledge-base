@@ -866,4 +866,5 @@ Se pasa de una página a otra con UP/DOWN. Posiciones en la pantalla: arriba izq
   - ECO: ahorro de energía.
 - ⚠️ En la tabla del manual, la columna de batería de las páginas 3 y 4 no coincide con lo que se vio en pantalla el 2026-12-07 (la página 4 mostró 26 %). Confirmar en la práctica.
 - **Página 4, dato de la red:** según el manual es *"Mains charging capacity for the day"*, es decir, solo la energía de red que **cargó la batería** en el día. **No incluye** lo que la casa consume directo de la red en BYPASS. Para medir el consumo total de red se usa el medidor de la empresa: lectura al anochecer y a la mañana siguiente. Otra opción es la app por Wi-Fi, si guarda historial ⚠️. Se puede verificar viendo si el dato sube cuando el inversor está en BYPASS.
+- **Sentido de las flechas:** la corriente de la batería (pág. 2) se muestra **sin signo**. Si las flechas van del inversor hacia la batería, está **cargando**; si van de la batería hacia el inversor, está **descargando**. Verificado con fotos del 2026-12-07.
 
