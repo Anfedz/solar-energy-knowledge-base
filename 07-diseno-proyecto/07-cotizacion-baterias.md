@@ -867,4 +867,8 @@ Se pasa de una página a otra con UP/DOWN. Posiciones en la pantalla: arriba izq
 - ⚠️ En la tabla del manual, la columna de batería de las páginas 3 y 4 no coincide con lo que se vio en pantalla el 2026-12-07 (la página 4 mostró 26 %). Confirmar en la práctica.
 - **Página 4, dato de la red:** según el manual es *"Mains charging capacity for the day"*, es decir, solo la energía de red que **cargó la batería** en el día. **No incluye** lo que la casa consume directo de la red en BYPASS. Para medir el consumo total de red se usa el medidor de la empresa: lectura al anochecer y a la mañana siguiente. Otra opción es la app por Wi-Fi, si guarda historial ⚠️. Se puede verificar viendo si el dato sube cuando el inversor está en BYPASS.
 - **Sentido de las flechas:** la corriente de la batería (pág. 2) se muestra **sin signo**. Si las flechas van del inversor hacia la batería, está **cargando**; si van de la batería hacia el inversor, está **descargando**. Verificado con fotos del 2026-12-07.
+- **Energía tomada de la red:** el inversor **no tiene contador acumulado** de lo que la casa toma de la red en BYPASS. El manual solo lista la potencia instantánea de la red (pág. 3) y la red usada para cargar la batería (pág. 4).
+  - **Opción 1, la más confiable:** el medidor de la empresa. Leerlo siempre a la misma hora y restar lecturas.
+  - **Opción 2, estimación con los contadores del inversor:** red ≈ Δconsumo total (pág. 4) − Δgeneración FV total (pág. 3) + Δ% batería × ≈ 11 kWh + pérdidas (≈ 5–10 % de lo que pasa por la batería). Ejemplo, del 2026-12-07 15:39 al 2026-12-08 10:59: 9,8 − 10,2 + 2,9 + ≈ 0,5 ≈ 3 kWh ⚠️.
+  - **Opción 3:** la app por Wi-Fi, si guarda historial de red ⚠️ (por confirmar).
 
