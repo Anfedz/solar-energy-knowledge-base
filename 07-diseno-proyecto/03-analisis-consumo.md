@@ -30,6 +30,10 @@
 | ago-26 | 30 | **804** | **26,8** | 890,27 | 780 250 |
 | sep-26 | 29 | 635 | 21,9 | 873,69 | 604 380 |
 | oct-26 | 33 | 439 | 13,3 | 873,69 | 414 000 |
+| nov-26 | 29 | 426 | 14,7 | — | 432 340 ⚠️ (valor del último pago) |
+| dic-26 | 33 | 529 | 16,0 | **1 012,63** | 584 640 |
+
+> **dic-26 (11-nov → 14-dic-2026):** es la primera factura con el sistema solar, pero lo tuvo solo una parte del período: instalado el 20 o el 28 de noviembre ⚠️ (las fuentes no coinciden), sin batería hasta el 7 de diciembre. Los paneles generaron ≈ 200 kWh en el período ⚠️ (contador del inversor), todos consumidos en la casa. Sin ellos, la factura habría sido de ≈ 730 kWh (≈ 22 kWh/día). La tarifa subió a **$1 012,63/kWh** (CU $1 005,40 + COT). La factura trae una **meta diaria individual de 13,8 kWh** (programa El Niño). Lectura: 97 774 → 98 303.
 
 ## 3. Cómo se arma tu factura (hallazgos)
 
